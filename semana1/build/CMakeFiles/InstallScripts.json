@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/victor/robot-simulator/semana1/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
